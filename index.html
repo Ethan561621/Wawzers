@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy 4th Monthsary, Baby 💚</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #b8e994, #38ada9);
+      font-family: "Poppins", sans-serif;
+      text-align: center;
+      padding: 20px;
+      color: #333;
+      overflow-x: hidden;
+      overflow-y: auto;
+    }
+
+    /* Falling hearts */
+    .heart-fall {
+      position: fixed;
+      top: -50px;
+      font-size: 24px;
+      color: rgba(0, 128, 0, 0.6);
+      animation: fall 6s linear infinite, fade 6s ease-in forwards;
+    }
+    @keyframes fall {
+      0% { transform: translateY(-50px) rotate(0deg); }
+      100% { transform: translateY(110vh) rotate(360deg); }
+    }
+    @keyframes fade {
+      0% { opacity: 1; }
+      80% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+
+    /* Zoom-in animation for containers */
+    .zoom-in {
+      animation: zoomIn 1.5s ease forwards;
+    }
+    @keyframes zoomIn {
+      0% { transform: scale(0.9); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    /* Tinted green container */
+    .container {
+      background: rgba(184, 233, 148, 0.6);
+      backdrop-filter: blur(8px);
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+      max-width: 600px;
+      margin: 50px auto;
+      z-index: 1;
+      position: relative;
+    }
+
+    h1 {
+      color: #1b4332;
+      font-size: 2.2em;
+    }
+    p {
+      text-align: justify;
+      line-height: 1.8;
+      font-size: 1.05em;
+      color: #1a1a1a;
+    }
+    .heart {
+      font-size: 2.5em;
+      color: #1b4332;
+      animation: pulse 1s infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+    .footer {
+      margin-top: 20px;
+      font-style: italic;
+      color: #1b4332;
+    }
+
+    /* Picture container */
+    .image-container {
+      background: rgba(184, 233, 148, 0.6);
+      backdrop-filter: blur(8px);
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+      max-width: 400px;
+      margin: 30px auto;
+      text-align: center;
+    }
+    .image-container img {
+      max-width: 200px;
+      border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div id="hearts"></div>
+
+  <div class="container zoom-in">
+    <div class="heart">💚</div>
+    <h1>Happy 4th Monthsary, Baby 💚</h1>
+    <p>Baby, apat na buwan na tayong magkasama sa paglalakbay na ito, at hanggang ngayon, parang panaginip pa rin ang lahat. Sa bawat araw na kasama kita, mas lalo kong nararamdaman kung gaano ako kaswerte na ikaw ang kapiling ko. Hindi ko man maipahayag nang buo ang nararamdaman ko sa salita, pero sana maramdaman mo sa bawat yakap, bawat tingin, at bawat mensahe ko kung gaano kita kamahal.</p>
+    <p>Hindi naging madali ang lahat, Baby. May mga tampuhan, may mga oras na hindi tayo nagkakaintindihan. Pero sa lahat ng iyon, mas lalo kong napagtanto na ikaw ang gusto kong makasama sa bawat laban. Natutunan kong mahalin hindi lang ang iyong mga ngiti, kundi pati na rin ang iyong mga luha at kahinaan. Ikaw ang tahanan ko, at sa tuwing napapagod ako sa mundo, ikaw ang pahinga ko.</p>
+    <p>Sa loob ng apat na buwan, nakita ko kung gaano ka kaalaga at kabuti. Baby, salamat sa pag-unawa, sa pagtanggap sa akin kahit may mga pagkukulang ako. Salamat sa pagiging sandalan ko at sa hindi pagbitaw sa akin kahit may mga pagkakataong mahirap. Hindi ko maipagpapalit ang lahat ng ito—ang mga simpleng moment natin na puno ng tawa, at kahit ang mga seryosong usapan na nagpapatatag sa atin.</p>
+    <p>Pangako ko, Baby, na patuloy kong aalagaan ang relasyon natin. Hindi ko hahayaang mawala ang tiwala at pagmamahalan na binuo natin. Kung may mga darating mang pagsubok, haharapin natin ’yon nang magkasama. Patuloy akong magbabago para mas maging karapat-dapat sa ’yo at sa pagmamahal mo.</p>
+    <p>Mahal na mahal kita, Baby. Happy 4th Monthsary sa atin! Marami pa tayong buwan, taon, at alaala na pagsasamahan. At sa bawat isa niyon, ikaw at ikaw pa rin ang pipiliin ko—kahapon, ngayon, at sa mga susunod na bukas.</p>
+    <div class="footer">— Mula sa taong laging pipiliin ka 💕</div>
+  </div>
+
+  <div class="image-container zoom-in">
+    <img src="https://i.ibb.co/q3f2X9Qg/IMG-20250809-095751-755.jpg" alt="Us">
+  </div>
+
+  <script>
+    // Generate falling hearts with random delays
+    const heartsContainer = document.getElementById('hearts');
+    for (let i = 0; i < 20; i++) {
+      let heart = document.createElement('div');
+      heart.className = 'heart-fall';
+      heart.innerHTML = '💚';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (Math.random() * 3 + 4) + 's';
+      heart.style.fontSize = (Math.random() * 10 + 20) + 'px';
+      heart.style.animationDelay = (Math.random() * 5) + 's';
+      heartsContainer.appendChild(heart);
+    }
+  </script>
+</body>
+</html>
